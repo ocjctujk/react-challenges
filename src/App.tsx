@@ -1,6 +1,6 @@
 // import ProgressBar from "./components/ProgressBar";
 
-import GridLights from "./components/GridLights";
+// import GridLights from "./components/GridLights";
 
 // import OtpInput from "./components/OtpInput";
 
@@ -8,22 +8,17 @@ import GridLights from "./components/GridLights";
 
 // import PaginationDemo from "./components/PaginationDemo";
 
-// import FileExplorer from "./components/FileExplorer";
+import FileExplorer from "./components/FileExplorer";
 
 export default function App() {
   return (
     <>
       {/* <ProgressBar /> */}
-
-      {/* <FileExplorer /> */}
-
+      <FileExplorer />
       {/* <PaginationDemo /> */}
-
       {/* <PasswordGenerator /> */}
-
       {/* <OtpInput /> */}
-
-      <GridLights />
+      {/* <GridLights /> */}
     </>
   );
 }
